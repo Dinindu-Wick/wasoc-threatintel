@@ -25,7 +25,7 @@
         "description": "The rules maps potential threat actor activities in OfficeActivity from known malicious IP address related to phishing campaign.",
         "severity": "High",
         "enabled": true,
-        "query": "//WASOC-Intelligence phishing-005\",
+        "query": "//WASOC-Intelligence phishing-005\n",
         "queryFrequency": "PT1H",
         "queryPeriod": "P14D",
         "triggerOperator": "GreaterThan",
